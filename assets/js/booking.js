@@ -124,7 +124,7 @@ function initListing() {
   for (const [key, room] of Object.entries(rates)) {
     const card = document.createElement('article');
     card.className = 'room-card';
-    card.innerHTML = `<div class="room-photo"><img loading="lazy" decoding="async" src="${room.photos[0]}" alt="Ảnh minh họa phòng ${room.name}"></div>
+    card.innerHTML = `<div class="room-photo"><img loading="lazy" decoding="async" src="${room.photos[0]}" alt="Ảnh phòng ${room.name}"></div>
       <h3>${room.name}</h3><p>${room.spec}</p><p class="rate" id="${key}-rate"></p><p id="${key}-total"></p>
       <button class="primary" type="button" data-room="${key}">Chọn phòng</button>`;
     list.append(card);
@@ -151,7 +151,7 @@ function initListing() {
 }
 
 function initGallery(room) {
-  const photos = room.photos.map((src, index) => ({ src, caption: 'Ảnh minh họa · ' + room.name + ' · Góc nhìn ' + (index + 1) }));
+  const photos = room.photos.map((src, index) => ({ src, caption: 'Ảnh · ' + room.name + ' · Góc nhìn ' + (index + 1) }));
   const strip = byId('thumbnails');
   const main = byId('room-image');
   function select(index) {
@@ -164,7 +164,7 @@ function initGallery(room) {
   main.onerror = () => {
     if (main.getAttribute('src') === photos[0].src) return;
     select(0);
-    byId('photo-caption').textContent = 'Chưa tải được ảnh. Đang hiển thị ảnh minh họa';
+    byId('photo-caption').textContent = 'Chưa tải được ảnh. Đang hiển thị ảnh khác';
   };
   photos.forEach((photo, i) => {
     const button = document.createElement('button');

@@ -3,6 +3,8 @@
 /playwright-report/
 /test-results/
 *.log
+/.agents/
+/agents/
 
 # Local environment settings
 .env

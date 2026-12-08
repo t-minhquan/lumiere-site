@@ -5,8 +5,8 @@ const guests = byId('guests');
 const contact = byId('contact');
 const payment = byId('payment');
 const rates = {
-  sea: { name: 'Ocean Deluxe', nightly: 10395000 },
-  garden: { name: 'Garden Superior', nightly: 8186000 }
+  sea: { name: 'Ocean Deluxe', nightly: 15000000 },
+  garden: { name: 'Garden Superior', nightly: 13000000 }
 };
 const holidayMeals = [
   { date: '2026-12-24', label: 'Tiệc Giáng sinh', price: 2480000 },
@@ -119,34 +119,26 @@ function initGallery(key, name) {
   const sea = key === 'sea';
   const collection = sea ? 'GARDEN-DELUXE' : 'GARDEN-SUPERIOR';
   const numbers = sea ? [2, 5, 10, 6] : [1, 2, 3, 7];
-  const source = 'https://furamavietnam.com/room-suites/' + (sea ? 'phong-ocean-deluxe/' : 'garden-superior/');
   const photos = [{
     src: 'assets/images/' + key + '.webp',
     caption: 'Ảnh minh họa · ' + (sea ? 'Phòng hướng biển' : 'Phòng hướng vườn'),
-    credit: 'Pexels',
-    source: sea ? 'https://www.pexels.com/photo/6752175/' : 'https://www.pexels.com/photo/16436921/'
   }, ...numbers.map((number, index) => ({
     src: 'https://furamavietnam.com/wp-content/uploads/2025/01/Furama-Resort-Danang-' + collection + '-' + number + '-1024x683.jpg',
     caption: name + ' · Góc nhìn ' + (index + 1),
-    credit: 'Furama Resort Đà Nẵng',
-    source
   }))];
   const strip = byId('thumbnails');
   const main = byId('room-image');
-  const credit = byId('photo-source');
   function select(index) {
     const photo = photos[index];
     main.src = photo.src;
     main.alt = photo.caption;
     byId('photo-caption').textContent = photo.caption;
-    credit.href = photo.source;
-    credit.textContent = photo.credit;
     Array.from(strip.children).forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
   }
   main.onerror = () => {
     if (main.getAttribute('src') === photos[0].src) return;
     select(0);
-    byId('photo-caption').textContent = 'Chưa tải được ảnh Furama. Đang hiển thị ảnh minh họa';
+    byId('photo-caption').textContent = 'Chưa tải được ảnh. Đang hiển thị ảnh minh họa';
   };
   photos.forEach((photo, i) => {
     const button = document.createElement('button');

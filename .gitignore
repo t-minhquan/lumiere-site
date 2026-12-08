@@ -1,0 +1,15 @@
+# Local preview and test output
+/.taste-skill/
+/playwright-report/
+/test-results/
+*.log
+
+# Local environment settings
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini

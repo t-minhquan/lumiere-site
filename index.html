@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="vi" data-type="place">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="page-type" content="place">
+  <meta name="page-kind" content="place">
+  <meta name="site-kind" content="other">
+  <title>Biển Mỹ Khê</title>
+  <meta name="description" content="Khám phá biển Mỹ Khê, Đà Nẵng qua video, ảnh và giao diện đặt phòng mô phỏng của một bài tập đại học.">
+  <meta property="og:title" content="Biển Mỹ Khê">
+  <meta property="og:description" content="Khám phá biển Mỹ Khê, Đà Nẵng qua video, ảnh và giao diện đặt phòng mô phỏng của một bài tập đại học.">
+  <meta property="og:type" content="website">
+  <!-- Paste the GA4 Google tag from your web data stream here when you have a G-… measurement ID. -->
+  <link rel="stylesheet" href="assets/css/home.css">
+  <link rel="stylesheet" href="assets/css/booking.css">
+</head>
+<body>
+  <a class="skip" href="#main">Đến nội dung chính</a>
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="beach-title">
+      <video id="beach-film" muted loop playsinline preload="none" aria-hidden="true"
+        poster="assets/images/beach-poster.webp" data-source="assets/video/my-khe.mp4"></video>
+      <div class="hero-copy" data-enter>
+        <p class="location">Đà Nẵng, Việt Nam</p>
+        <h1 id="beach-title">Biển Mỹ Khê</h1>
+        <button type="button" class="action video-control" id="video-control" hidden>Phát video</button>
+      </div>
+      <form id="search" class="search">
+        <label>Ngày nhận phòng<input id="arrival" type="date" required></label>
+        <label>Ngày trả phòng<input id="departure" type="date" required></label>
+        <label>Số khách<select id="guests"><option value="1">1 người lớn</option><option value="2" selected>2 người lớn</option><option value="3">3 người lớn</option></select></label>
+        <button class="primary">Tìm phòng →</button>
+        <small id="search-notice" role="status" hidden>Liên kết thiếu thông tin hoặc đã hết hạn. Vui lòng chọn lại kỳ nghỉ.</small>
+        <small id="length" aria-live="polite"></small>
+      </form>
+    </section>
+
+    <section class="rooms" id="rooms" aria-labelledby="rooms-title">
+      <h2 id="rooms-title" tabindex="-1">Chọn phòng</h2>
+      <p class="rooms-intro">Giá tham khảo từ <a href="https://furamavietnam.com/en/rack-rate-public-rate/">Furama Resort Đà Nẵng</a> · Áp dụng cho các đêm trong năm 2026. Giá gồm buffet sáng, VAT và 5% phí phục vụ. Ảnh minh họa.</p>
+      <div class="room-list">
+        <article class="room-card">
+          <div class="room-photo">
+            <img loading="lazy" decoding="async" alt="Phòng ngủ có cửa kính lớn nhìn ra biển" src="assets/images/sea.webp">
+          </div>
+          <h3>Ocean Deluxe</h3><p>Hướng biển · 43,7 m² · Ban công 11,3 m²</p>
+          <p class="rate" id="sea-rate"></p><p id="sea-total"></p>
+          <button class="primary" type="button" data-room="sea">Chọn phòng</button>
+        </article>
+        <article class="room-card">
+          <div class="room-photo">
+            <img loading="lazy" decoding="async" alt="Phòng ngủ nhìn ra hàng cọ và cây xanh nhiệt đới" src="assets/images/garden.webp">
+          </div>
+          <h3>Garden Superior</h3><p>Hướng vườn · 40,1 m² · Ban công 11,3 m²</p>
+          <p class="rate" id="garden-rate"></p><p id="garden-total"></p>
+          <button class="primary" type="button" data-room="garden">Chọn phòng</button>
+        </article>
+      </div>
+    </section>
+
+    
+    <section class="gallery" id="coast" aria-labelledby="coast-title">
+      <div class="coast-intro">
+        <h2 id="coast-title">Bờ biển Đà Nẵng</h2>
+        <p>Từ bãi cát Mỹ Khê có thể nhìn dọc đường bờ biển về phía bán đảo Sơn Trà. Hai góc nhìn bên dưới cho thấy dải cát từ trên cao và đường chân trời thành phố sát biển.</p>
+      </div>
+      <div class="diptych">
+        <div class="frame"><img loading="lazy" decoding="async" alt="Dải cát Mỹ Khê với đường chân trời thành phố Đà Nẵng" src="assets/images/coastline.webp"></div>
+        <div class="frame"><img loading="lazy" decoding="async" alt="Bãi biển Mỹ Khê nhìn từ trên cao" src="assets/images/beach-aerial.webp"></div>
+      </div>
+      <div><a class="action" href="#rooms">Khám phá phòng <span aria-hidden="true">↓</span></a></div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <strong>Biển Mỹ Khê</strong>
+    <div>
+      <h2>Thanh toán</h2>
+      <div class="marks">
+        <span role="img" aria-label="Visa"><i class="mark-icon" style="--x: -2.8px; --width: 38px"></i></span>
+        <span role="img" aria-label="Mastercard"><i class="mark-icon" style="--x: -41.5px; --width: 35.9px"></i></span>
+        <span role="img" aria-label="MoMo"><i class="mark-icon" style="--x: -77.8px; --width: 30px"></i></span>
+      </div>
+      <p class="payment-note">Không hỗ trợ thanh toán</p>
+    </div>
+    <div>
+      <h2>Liên hệ</h2>
+      <div class="marks">
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (mở tab mới)"><i class="mark-icon" style="--x: -112.2px; --width: 30.6px" aria-hidden="true"></i></a>
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook (mở tab mới)"><i class="mark-icon" style="--x: -146.3px; --width: 30.7px" aria-hidden="true"></i></a>
+        <a href="https://mail.google.com/" target="_blank" rel="noopener noreferrer" aria-label="Gmail (mở tab mới)"><i class="mark-icon" style="--x: -179.5px; --width: 34px" aria-hidden="true"></i></a>
+      </div>
+    </div>
+    <p class="credits">Nguồn tư liệu · Pexels:
+      <a href="https://www.pexels.com/video/bi-n-m-khe-da-n-ng-19957788/">Video của Alex Nguyen</a>,
+      <a href="https://www.pexels.com/photo/skyline-of-da-nang-with-sandy-my-khe-beach-38190183/">ảnh đường bờ biển</a> và
+      <a href="https://www.pexels.com/photo/aerial-view-of-my-khe-beach-da-nang-39337597/">ảnh từ trên cao</a>,
+      <a href="https://www.pexels.com/photo/a-view-of-the-sea-through-the-windows-6752175/">ảnh phòng hướng biển</a> và
+      <a href="https://www.pexels.com/photo/room-with-the-view-of-palm-trees-in-a-tropical-resort-16436921/">ảnh phòng hướng vườn</a>.
+    </p>
+  </footer>
+
+  <script src="assets/js/beach-video.js"></script>
+  <script src="assets/js/booking.js"></script>
+</body>
+</html>

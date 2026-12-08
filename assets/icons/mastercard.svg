@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 150">
+  <title>Mastercard — cream and charcoal</title>
+  <circle cx="82" cy="75" r="53" fill="#F3E8D0"/>
+  <circle cx="138" cy="75" r="53" fill="#242321"/>
+  <path d="M110 33a53 53 0 0 1 0 84 53 53 0 0 1 0-84z" fill="#242321" stroke="#F3E8D0" stroke-width="2"/>
+</svg>

@@ -58,3 +58,6 @@ button, input, select, textarea,
 #promo h2, .quick-contact > :is(a, button) {
   font-family: "Fraunces", serif;
 }
+
+.location-map { flex-basis: 100%; min-width: 0; margin-top: 1.5rem; }
+.location-map iframe { display: block; width: 100%; height: clamp(260px, 40vw, 400px); border: 1px solid #cfbca8; border-radius: 16px; margin: .75rem 0; }

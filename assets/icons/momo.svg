@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 150">
+  <title>MoMo — cream and charcoal</title>
+  <g fill="#242321">
+    <rect x="13" y="22" width="194" height="106" rx="25"/>
+  </g>
+  <g fill="#F3E8D0" font-family="Arial Rounded MT Bold,Arial,sans-serif" font-weight="800" text-anchor="middle">
+    <text x="110" y="72" font-size="48" letter-spacing="-3">mo</text>
+    <text x="110" y="116" font-size="48" letter-spacing="-3">mo</text>
+  </g>
+</svg>

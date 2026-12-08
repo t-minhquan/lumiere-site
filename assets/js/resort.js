@@ -1,4 +1,4 @@
-﻿const resortNav = document.getElementById('site-nav');
+const resortNav = document.getElementById('site-nav');
 const onDetail = document.body.classList.contains('detail');
 const destinations = [
   ['about', 'Về chúng tôi'], ['rooms', 'Lưu trú'], ['dining', 'Ẩm thực'],
@@ -29,7 +29,7 @@ const rail = document.createElement('aside');
 rail.className = 'quick-contact';
 rail.setAttribute('aria-label', 'Liên hệ nhanh');
 rail.innerHTML = `<button type="button" title="Điện thoại" aria-label="Điện thoại" aria-expanded="false" aria-controls="phone-box">☎</button>
-  <a title="Bản đồ" aria-label="Xem bản đồ" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}" target="_blank" rel="noopener">⌖</a>
+  <a title="Bản đồ" aria-label="Xem bản đồ" href="${homeLink('location-map')}">⌖</a>
   <a title="Liên hệ" aria-label="Thông tin liên hệ" href="${homeLink('lien-he')}">✉</a>
   <div id="phone-box" hidden><small>Điện thoại minh họa</small><strong>0236 000 0000</strong>
   <button type="button" id="copy-phone">Sao chép số</button><span role="status"></span></div>`;

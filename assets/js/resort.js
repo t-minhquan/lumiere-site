@@ -166,3 +166,31 @@ languageSelect.onchange = () => {
   translatePage();
 };
 languageSelect.onchange();
+const aboutGallery = document.getElementById('about-gallery');
+if (aboutGallery) {
+  const previous = document.getElementById('about-previous');
+  const next = document.getElementById('about-next');
+  function updateGalleryButtons() {
+    previous.disabled = aboutGallery.scrollLeft <= 1;
+    next.disabled = aboutGallery.scrollLeft + aboutGallery.clientWidth >= aboutGallery.scrollWidth - 1;
+  }
+  function scrollGallery(direction) {
+    aboutGallery.scrollBy({
+      left: direction * aboutGallery.clientWidth * 0.75,
+      behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
+    });
+  }
+  previous.onclick = () => scrollGallery(-1);
+  next.onclick = () => scrollGallery(1);
+  aboutGallery.addEventListener('scroll', updateGalleryButtons, { passive: true });
+  new ResizeObserver(updateGalleryButtons).observe(aboutGallery);
+  updateGalleryButtons();
+  Object.assign(translations, {
+    'Biển Mỹ Khê':'My Khe Beach',
+    'Không gian nghỉ dưỡng · Ảnh minh họa':'Resort setting · Illustrative photo',
+    'Góc nghỉ ngơi · Ảnh minh họa':'A place to unwind · Illustrative photo',
+    'Khoảng lặng tại spa · Ảnh minh họa':'Quiet moments at the spa · Illustrative photo',
+    'Đà Nẵng từ trên cao':'Da Nang from above'
+  });
+  translatePage();
+}

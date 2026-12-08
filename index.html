@@ -6,24 +6,26 @@
   <meta name="page-type" content="place">
   <meta name="page-kind" content="place">
   <meta name="site-kind" content="other">
-  <title>Biển Mỹ Khê</title>
-  <meta name="description" content="Khám phá biển Mỹ Khê, Đà Nẵng qua video, ảnh và giao diện đặt phòng mô phỏng của một bài tập đại học.">
-  <meta property="og:title" content="Biển Mỹ Khê">
-  <meta property="og:description" content="Khám phá biển Mỹ Khê, Đà Nẵng qua video, ảnh và giao diện đặt phòng mô phỏng của một bài tập đại học.">
+  <title>Lumière Resort Da Nang</title>
+  <meta name="description" content="Khám phá Lumière Resort Da Nang, chọn phòng nghỉ bên biển Mỹ Khê và trải nghiệm ẩm thực, spa tại Đà Nẵng.">
+  <meta property="og:title" content="Lumière Resort Da Nang">
+  <meta property="og:description" content="Khám phá Lumière Resort Da Nang, chọn phòng nghỉ bên biển Mỹ Khê và trải nghiệm ẩm thực, spa tại Đà Nẵng.">
   <meta property="og:type" content="website">
   <!-- Paste the GA4 Google tag from your web data stream here when you have a G-… measurement ID. -->
   <link rel="stylesheet" href="assets/css/home.css">
   <link rel="stylesheet" href="assets/css/booking.css">
+<link rel="stylesheet" href="assets/css/resort.css">
 </head>
 <body>
   <a class="skip" href="#main">Đến nội dung chính</a>
+  <div id="site-nav"></div>
   <main id="main" tabindex="-1">
     <section class="hero" aria-labelledby="beach-title">
       <video id="beach-film" muted loop playsinline preload="none" aria-hidden="true"
         poster="assets/images/beach-poster.webp" data-source="assets/video/my-khe.mp4"></video>
       <div class="hero-copy" data-enter>
         <p class="location">Đà Nẵng, Việt Nam</p>
-        <h1 id="beach-title">Biển Mỹ Khê</h1>
+        <h1 id="beach-title">Lumière Resort</h1>
         <button type="button" class="action video-control" id="video-control" hidden>Phát video</button>
       </div>
       <form id="search" class="search">
@@ -36,32 +38,19 @@
       </form>
     </section>
 
+    <section class="resort-section about" id="about"><h2>Về chúng tôi</h2>
+      <p>Lumière Resort nằm bên biển Mỹ Khê, Đà Nẵng. Bạn có thể chọn phòng nhìn ra vườn, đón gió trên ban công riêng hoặc dành buổi chiều thư giãn tại spa.</p>
+    </section>
+
     <section class="rooms" id="rooms" aria-labelledby="rooms-title">
       <h2 id="rooms-title" tabindex="-1">Chọn phòng</h2>
       <p class="rooms-intro">Áp dụng cho các đêm trong năm 2026. Giá gồm buffet sáng, VAT và 5% phí phục vụ. Ảnh minh họa.</p>
-      <div class="room-list">
-        <article class="room-card">
-          <div class="room-photo">
-            <img loading="lazy" decoding="async" alt="Phòng ngủ có cửa kính lớn nhìn ra biển" src="assets/images/sea.webp">
-          </div>
-          <h3>Ocean Deluxe</h3><p>Hướng biển · 43,7 m² · Ban công 11,3 m²</p>
-          <p class="rate" id="sea-rate"></p><p id="sea-total"></p>
-          <button class="primary" type="button" data-room="sea">Chọn phòng</button>
-        </article>
-        <article class="room-card">
-          <div class="room-photo">
-            <img loading="lazy" decoding="async" alt="Phòng ngủ nhìn ra hàng cọ và cây xanh nhiệt đới" src="assets/images/garden.webp">
-          </div>
-          <h3>Garden Superior</h3><p>Hướng vườn · 40,1 m² · Ban công 11,3 m²</p>
-          <p class="rate" id="garden-rate"></p><p id="garden-total"></p>
-          <button class="primary" type="button" data-room="garden">Chọn phòng</button>
-        </article>
-      </div>
+      <div class="room-list"></div>
     </section>
 
     
-    <section class="rooms amenities" aria-labelledby="amenities-title">
-      <h2 id="amenities-title">Nhà hàng &amp; Spa</h2>
+    <section class="rooms amenities" id="dining" aria-labelledby="amenities-title">
+      <h2 id="amenities-title">Ẩm thực</h2>
       <div class="amenity-list">
         <article>
           <img loading="lazy" decoding="async" src="https://www.naturelankaresort.com/wp-content/uploads/2024/10/Ayurveda-Urlaub-Sri-Lanka.jpg" alt="Buffet hải sản và bít tết tại Café Indochine">
@@ -73,14 +62,21 @@
           <h3>Don Cipriani’s</h3>
           <p>Nhà hàng phục vụ món Ý truyền thống trong phòng ăn hoặc ngoài trời bên hồ bơi.</p>
         </article>
-        <article>
-          <img loading="lazy" decoding="async" src="https://www.tripcoupon.com/upload_files/MULS720230831060119.jpg" alt="Phòng massage với sàn gỗ tại V-Senses Wellness &amp; Spa">
-          <h3>V-Senses Wellness &amp; Spa</h3>
-          <p>Trong ngôi nhà Việt giữa vườn, bạn có thể chọn massage truyền thống Việt Nam hoặc massage đá nóng.</p>
+      </div>
+    </section>
+    <section class="resort-section spa" id="spa">
+      <div class="spa-layout"><article>
+          <img loading="lazy" decoding="async" src="https://www.tripcoupon.com/upload_files/MULS720230831060119.jpg" alt="Phòng massage với sàn gỗ tại La Maison des Sens Spa">
+          <h2>La Maison des Sens Spa</h2>
+          <p>Tại La Maison des Sens Spa, giữa khu vườn yên tĩnh, bạn có thể chọn massage truyền thống Việt Nam hoặc massage đá nóng.</p>
         </article>
       </div>
     </section>
 
+    <section class="resort-section offers" id="offers">
+      <h2>Ưu đãi độc quyền</h2><h3>Tặng buffet sáng cho hai khách</h3>
+      <p>Bữa sáng đã bao gồm trong giá mỗi đêm.</p><a class="primary" href="#rooms">Xem phòng</a>
+    </section>
     <section class="gallery" id="coast" aria-labelledby="coast-title">
       <div class="coast-intro">
         <h2 id="coast-title">Bờ biển Đà Nẵng</h2>
@@ -95,8 +91,8 @@
 
   </main>
 
-  <footer class="footer">
-    <strong>Biển Mỹ Khê</strong>
+  <footer class="footer" id="lien-he">
+    <strong>Lumière Resort</strong>
     <div>
       <h2>Thanh toán</h2>
       <div class="marks">
@@ -107,7 +103,7 @@
       <p class="payment-note">Không hỗ trợ thanh toán</p>
     </div>
     <div>
-      <h2>Liên hệ</h2>
+      <h2>Liên hệ</h2><p>107-109 Võ Nguyên Giáp, phường Ngũ Hành Sơn, TP Đà Nẵng</p><p>Điện thoại minh họa · 0236 000 0000</p>
       <div class="marks">
         <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (mở tab mới)"><i class="mark-icon" style="--x: -112.2px; --width: 30.6px" aria-hidden="true"></i></a>
         <a href="https://www.facebook.com/minh.quan.221925" target="_blank" rel="noopener noreferrer" aria-label="Facebook (mở tab mới)"><i class="mark-icon" style="--x: -146.3px; --width: 30.7px" aria-hidden="true"></i></a>
@@ -116,7 +112,14 @@
     </div>
   </footer>
 
+  <dialog id="promo" aria-labelledby="promo-title">
+    <button type="button" id="promo-close" aria-label="Đóng ưu đãi" autofocus>Đóng ×</button>
+    <h2 id="promo-title">Tặng buffet sáng cho hai khách</h2>
+    <p>Bữa sáng đã bao gồm trong giá mỗi đêm.</p>
+    <a class="primary" href="#rooms">Xem phòng</a>
+  </dialog>
   <script src="assets/js/beach-video.js"></script>
   <script src="assets/js/booking.js"></script>
+<script src="assets/js/resort.js"></script>
 </body>
 </html>

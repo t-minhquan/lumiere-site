@@ -110,7 +110,7 @@ button, input, select, textarea,
   background-position:center;
 }
 #offers { background-image:linear-gradient(90deg,#211810e8,#21181050),url("https://planetescape.pl/app/uploads/2015/09/Gran-Palma-Paracas-Bufet-2.jpg"); }
-#festive { background-image:linear-gradient(90deg,#211810e8,#21181050),url("https://whatsnewindonesia.com/sites/default/files/inline-images/Jumeirah-Festive-Campaign.jpg"); }
+#festive { background-image:linear-gradient(90deg,#211810d9,#21181035),url("https://www.fairmont-san-francisco.com/content/uploads/2022/05/Fairmont-SF_Lobby-Tree.jpeg"),url("../images/beach-poster.webp"); background-position:center; }
 #events { background-image:linear-gradient(90deg,#211810e8,#21181050),url("https://assets.simpleviewinc.com/simpleview/image/upload/c_limit%2Cq_75%2Cw_1200/v1/crm/adelaide/Grand-Ballroom_5384B581-FD04-4F11-96C68A8ADAD2E09B_d8b2e1b8-f31f-4db5-8bed078b12368139.jpg"); }
 #leisure { background-image:linear-gradient(90deg,#211810e8,#21181050),url("https://iwandered.net/wp-content/uploads/2022/09/premier-village-danang.jpg"); }
 #offers p, #festive p, #events p, #leisure p { max-width:48ch; }
@@ -128,3 +128,6 @@ button, input, select, textarea,
 .villa-enquiry { margin-top:4rem; border-top:1px solid #cfbca8; padding-top:2rem; }
 .offer-content > .primary { display:inline-block; text-decoration:none; margin-top:1rem; }
 @media(max-width:48rem) { .offer-benefits { grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; } }
+
+.room-card .room-photo { aspect-ratio:auto; background:transparent; }
+.room-card .room-photo img, .detail #room-image { width:100%; height:auto; aspect-ratio:auto; object-fit:contain; }

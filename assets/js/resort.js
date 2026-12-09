@@ -80,19 +80,14 @@ const translations = {
   'Điểm đến':'Destination', 'Đặt phòng':'Book now', 'Ngày nhận phòng':'Check-in', 'Ngày trả phòng':'Check-out',
   'Số khách':'Guests', '1 người lớn':'1 adult', '2 người lớn':'2 adults', '3 người lớn':'3 adults',
   'Tìm phòng →':'Find a room →', 'Chọn phòng':'Choose a room', 'Phòng Ban Công':'Balcony Room',
-  'Tặng buffet sáng cho hai khách':'Breakfast for two included', 'Bữa sáng đã bao gồm trong giá mỗi đêm.':'Breakfast is included in your nightly room rate.',
   'Xem chi tiết':'View details', 'Đóng ×':'Close ×', '← Ưu đãi độc quyền':'← Exclusive offers',
   'Bắt đầu ngày mới tại Lumière Resort':'Start your day at Lumière Resort',
   'Quyền lợi':'Benefits', 'Quyền lợi lưu trú':'Stay benefits', 'Điều kiện áp dụng':'Terms & conditions',
   'Cách đặt phòng':'How to book', 'Kỳ nghỉ của bạn':'Your stay', 'Chọn ngày để xem giá phòng và tổng dự kiến.':'Choose your dates to see room rates and the estimated total.',
-  'Buffet sáng hằng ngày cho hai khách.':'Daily buffet breakfast for two guests.',
   'Áp dụng cho cả năm hạng phòng.':'Available with all five room categories.',
   'Giá phòng đã bao gồm VAT và 5% phí phục vụ.':'Room rates include VAT and a 5% service charge.',
-  'Dành buổi sáng thư thả trước khi khám phá Đà Nẵng. Kỳ nghỉ của hai bạn đã bao gồm buffet sáng trong giá phòng.':'Take a leisurely morning before exploring Da Nang. Your room rate includes buffet breakfast for two.',
-  'Áp dụng cho các đêm lưu trú trong năm 2026. Bữa sáng đã bao gồm trong đơn giá, không cần mã ưu đãi. Phụ thu khách thứ ba và phụ thu dịp lễ được hiển thị riêng khi chọn ngày và số khách.':'Valid for stays during 2026. Breakfast is included with no promotion code required. Additional guest and holiday charges appear separately after you select dates and guests.',
   'Chọn ngày nhận, ngày trả và số khách. Chọn hạng phòng phù hợp để xem tổng dự kiến, nhập thông tin và chọn hình thức thanh toán.':'Select your check-in, check-out and number of guests. Choose a room to view the estimated total, enter your details and select a payment method.',
   'Lumière Resort nằm bên biển Mỹ Khê, Đà Nẵng. Bạn có thể chọn phòng nhìn ra vườn, đón gió trên ban công riêng hoặc dành buổi chiều thư giãn tại spa.':'Lumière Resort is by My Khe Beach in Da Nang. Choose a garden view, enjoy a private balcony or spend an afternoon at the spa.',
-  'Áp dụng cho các đêm trong năm 2026. Giá gồm buffet sáng, VAT và 5% phí phục vụ. ':'Valid for stays during 2026. Rates include breakfast, VAT and a 5% service charge. ',
   'Thưởng thức các món Á, Âu và Ấn Độ, cùng buffet hải sản và bít tết vào buổi tối.':'Enjoy Asian, European and Indian dishes, with a seafood and steak buffet in the evening.',
   'Nhà hàng phục vụ món Ý truyền thống trong phòng ăn hoặc ngoài trời bên hồ bơi.':'Traditional Italian dining indoors or outdoors by the pool.',
   'Tại La Maison des Sens Spa, giữa khu vườn yên tĩnh, bạn có thể chọn massage truyền thống Việt Nam hoặc massage đá nóng.':'In a quiet garden setting at La Maison des Sens Spa, choose a traditional Vietnamese or hot stone massage.',
@@ -113,7 +108,6 @@ const translations = {
   'Thẻ ngân hàng':'Bank card', 'Chuyển khoản':'Bank transfer', 'Thanh toán tại khách sạn':'Pay at the hotel',
   'Sửa thông tin khách':'Edit guest details',
   'Đây là mô phỏng đặt phòng. Lựa chọn của bạn chỉ hiển thị trong phiên này.':'This is a booking demonstration. Your selection is shown for this session.',
-  'Buffet sáng hằng ngày cho hai khách. Đơn giá đã gồm VAT và 5% phí phục vụ.':'Daily buffet breakfast for two. Rates include VAT and a 5% service charge.',
   'Nhận phòng từ 14:00 · Trả phòng trước 11:00':'Check-in from 14:00 · Check-out before 11:00'
 };
 Object.assign(translations, {
@@ -130,6 +124,10 @@ Object.assign(translations, {
   "Đặt phòng trực tiếp để nhận Spa Voucher VND 300.000 và F&B voucher VND 200.000 cùng nhiều quyền lợi khác.": "Book directly for a VND 300,000 Spa Voucher and a VND 200,000 F&B voucher, plus additional benefits.",
   "Biệt thự Lumière": "Lumière Villas",
   "Liên hệ để tìm hiểu lựa chọn biệt thự phù hợp cho kỳ nghỉ của bạn.": "Contact us to explore villa options for your stay."
+});
+Object.assign(translations, {
+  'Wi-Fi miễn phí trong phòng và khu vực chung. Đơn giá đã gồm VAT và 5% phí phục vụ.': 'Complimentary Wi-Fi in rooms and public areas. Rates include VAT and a 5% service charge.',
+  'Áp dụng cho các đêm trong năm 2026. Wi-Fi miễn phí trong phòng và khu vực chung. Giá gồm VAT và 5% phí phục vụ.': 'Valid for stays during 2026. Complimentary Wi-Fi in rooms and public areas. Rates include VAT and a 5% service charge. '
 });
 const phraseTranslations = [
   ['Tổng dự kiến', 'Estimated total'], ['Cần xác nhận giá', 'Rate confirmation required'],
